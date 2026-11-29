@@ -2,7 +2,7 @@
 
 > Assam map portal and GIS data: district and village explorer, 12 catalogued KML/KMZ map sets, and GeoJSON layers for districts, villages, constituencies, railways and more.
 
-**[Live site](https://axomrank.github.io/assam-maps/)** · [Part of AxomRank](https://github.com/axomrank)
+**[Live site](https://axomrank.com/assam-maps/)** · [Part of AxomRank](https://github.com/axomrank)
 
 ## At a glance
 
