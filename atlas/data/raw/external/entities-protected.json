@@ -1,0 +1,262 @@
+{
+ "kaziranga": {
+  "name": {
+   "en": "Kaziranga",
+   "as": "কাজিৰঙা"
+  },
+  "geo": [
+   26.5775,
+   93.1711
+  ]
+ },
+ "ag-manas-site": {
+  "name": {
+   "en": "Manas Wildlife Sanctuary",
+   "as": "মানাহ বন্যপ্ৰাণী অভয়াৰণ্য"
+  },
+  "geo": [
+   26.725,
+   90.95
+  ]
+ },
+ "ag-nameri": {
+  "name": {
+   "en": "Nameri",
+   "as": "নামেৰি"
+  },
+  "geo": [
+   26.93,
+   92.85
+  ]
+ },
+ "ag-orang": {
+  "name": {
+   "en": "Orang",
+   "as": "ওৰাং"
+  },
+  "geo": [
+   26.57,
+   92.33
+  ]
+ },
+ "ag-dibru": {
+  "name": {
+   "en": "Dibru-Saikhowa",
+   "as": "ডিব্ৰু-চৈখোৱা"
+  },
+  "geo": [
+   27.65,
+   95.4
+  ]
+ },
+ "ag-dehing": {
+  "name": {
+   "en": "Dehing Patkai",
+   "as": "দেহিং পাটকাই"
+  },
+  "geo": [
+   27.3,
+   95.5
+  ]
+ },
+ "ag-raimona": {
+  "name": {
+   "en": "Raimona",
+   "as": "ৰায়মনা"
+  },
+  "geo": [
+   26.67,
+   90.05
+  ]
+ },
+ "ag-sikhna": {
+  "name": {
+   "en": "Sikhna Jwhwlao",
+   "as": "চিখনা জহলাও"
+  },
+  "geo": [
+   26.62,
+   90.42
+  ]
+ },
+ "ag-hollongapar": {
+  "name": {
+   "en": "Hollongapar",
+   "as": "হোলোঙাপাৰ"
+  },
+  "geo": [
+   26.67,
+   94.35
+  ]
+ },
+ "ag-garampani": {
+  "name": {
+   "en": "Garampani",
+   "as": "গৰমপানী"
+  },
+  "geo": [
+   26.38,
+   93.93
+  ]
+ },
+ "ag-burachapori": {
+  "name": {
+   "en": "Burachapori",
+   "as": "বুঢ়াচাপৰি"
+  },
+  "geo": [
+   26.6,
+   92.72
+  ]
+ },
+ "ag-bornadi": {
+  "name": {
+   "en": "Bornadi",
+   "as": "বৰনদী"
+  },
+  "geo": [
+   26.87,
+   91.75
+  ]
+ },
+ "ag-sonairupai": {
+  "name": {
+   "en": "Sonai Rupai",
+   "as": "সোণাই ৰূপাই"
+  },
+  "geo": [
+   26.87,
+   92.48
+  ]
+ },
+ "ag-pobitora": {
+  "name": {
+   "en": "Pobitora",
+   "as": "পবিতৰা"
+  },
+  "geo": [
+   26.23,
+   92.05
+  ]
+ },
+ "ag-panidihing": {
+  "name": {
+   "en": "Pani Dihing",
+   "as": "পানীদিহিং"
+  },
+  "geo": [
+   27.03,
+   94.75
+  ]
+ },
+ "ag-bherjan": {
+  "name": {
+   "en": "Bherjan-Borajan-Padumoni",
+   "as": "ভেৰজান-বৰজান-পদুমনি"
+  },
+  "geo": [
+   27.47,
+   95.32
+  ]
+ },
+ "ag-nambor": {
+  "name": {
+   "en": "Nambor",
+   "as": "নাম্বৰ"
+  },
+  "geo": [
+   26.3,
+   93.75
+  ]
+ },
+ "ag-eastka": {
+  "name": {
+   "en": "East Karbi Anglong",
+   "as": "পূব কাৰ্বি আংলং"
+  },
+  "geo": [
+   26.02,
+   93.55
+  ]
+ },
+ "ag-laokhowa": {
+  "name": {
+   "en": "Laokhowa",
+   "as": "লাওখোৱা"
+  },
+  "geo": [
+   26.5,
+   92.82
+  ]
+ },
+ "ag-chakrashila": {
+  "name": {
+   "en": "Chakrashila",
+   "as": "চক্ৰশিলা"
+  },
+  "geo": [
+   26.3,
+   90.3
+  ]
+ },
+ "ag-maratlongri": {
+  "name": {
+   "en": "Marat Longri",
+   "as": "মাৰাট লংৰি"
+  },
+  "geo": [
+   25.75,
+   93.25
+  ]
+ },
+ "ag-namdoi": {
+  "name": {
+   "en": "Nambor-Doigrung",
+   "as": "নাম্বৰ-দৈগ্ৰুং"
+  },
+  "geo": [
+   26.18,
+   93.98
+  ]
+ },
+ "ag-borail": {
+  "name": {
+   "en": "Borail",
+   "as": "বৰাইল"
+  },
+  "geo": [
+   25.15,
+   93.0
+  ]
+ },
+ "ag-amchang": {
+  "name": {
+   "en": "Amchang",
+   "as": "আমচাং"
+  },
+  "geo": [
+   26.15,
+   91.85
+  ]
+ },
+ "ag-deepor-beel": {
+  "name": {
+   "en": "Deepor Beel",
+   "as": "দীপৰ বিল"
+  },
+  "geo": [
+   26.133,
+   91.65
+  ]
+ },
+ "ag-charaideo": {
+  "name": {
+   "en": "Charaideo Moidams",
+   "as": "চৰাইদেউ মৈদাম"
+  },
+  "geo": [
+   26.93,
+   94.87
+  ]
+ }
+}

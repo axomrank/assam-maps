@@ -1,0 +1,84 @@
+/* AxomRank Atlas of Assam: one A4-landscape plate per page. Brand: maroon #80151A, ivory #F7F2EC, gold #A77B37. */
+@page { size: 297mm 210mm; margin: 0; }
+:root { --maroon: #80151A; --ivory: #F7F2EC; --ink: #292929; --muted: #6F625B; --gold: #A77B37; --gold-light: #E7C873; --hair: #DED4CC; }
+* { box-sizing: border-box; }
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body { margin: 0; font: 8.4pt/1.38 "Noto Sans", "Noto Sans Bengali", sans-serif; color: var(--ink); background: #CFC8C0; }
+
+.page { width: 297mm; height: 210mm; overflow: hidden; position: relative; background: var(--ivory); break-after: page; page-break-after: always; }
+@media print { body { zoom: 1 !important; background: none; } }
+@media screen { .page { margin: 8mm auto; box-shadow: 0 2mm 8mm rgba(0,0,0,.18); } }
+
+/* ---------- plate ---------- */
+.plate { padding: 8mm 9mm 0; display: grid; grid-template-rows: 19mm 162mm 1fr; }
+.plate-head { display: grid; grid-template-columns: 1fr auto; align-items: end; border-bottom: .5mm solid var(--maroon); padding-bottom: 1.6mm; }
+.kicker { font: 700 7pt/1 "Noto Sans"; letter-spacing: .16em; text-transform: uppercase; color: var(--gold); margin: 0 0 1.4mm; }
+.kicker b { color: var(--maroon); }
+.plate-head h1 { font: 700 17pt/1.05 "Noto Sans"; color: var(--maroon); margin: 0; }
+.tier { text-align: right; font-size: 7pt; color: var(--muted); line-height: 1.25; }
+.tier .stars { display: block; font-size: 14pt; letter-spacing: .08em; color: var(--maroon); line-height: 1; }
+.tier .stars i { color: #D8CEC4; font-style: normal; }
+
+.plate-body { display: grid; grid-template-columns: 192mm 1fr; gap: 5mm; padding-top: 0; margin-top: 0; }
+.map-panel { margin: 0; height: 162mm; }
+.map-panel svg { display: block; }
+.margin { display: flex; flex-direction: column; gap: 1.8mm; min-width: 0; height: 162mm; overflow: hidden; }
+
+.badge { background: var(--maroon); color: var(--ivory); border-radius: 2mm; padding: 2.4mm 3mm; }
+.badge .n { font: 700 15pt/1 "Noto Sans"; color: var(--gold-light); }
+.badge .l { font-size: 7.2pt; line-height: 1.3; }
+.badge .fam { margin-top: 1.2mm; font-size: 6.8pt; color: #EBDCCB; }
+.badge .fam span { white-space: nowrap; margin-right: 2mm; }
+
+.box h2 { font: 700 6.8pt/1 "Noto Sans"; letter-spacing: .14em; text-transform: uppercase; color: var(--maroon); margin: 0 0 1.2mm; padding-bottom: .8mm; border-bottom: .25mm solid var(--hair); }
+.facts { margin: 0; padding-left: 3.2mm; }
+.facts li { margin: 0 0 .5mm; }
+.facts li::marker { color: var(--gold); }
+.facts b { color: var(--maroon); }
+
+.confuse { width: 100%; border-collapse: collapse; font-size: 7.2pt; }
+.confuse td { padding: .7mm 1mm; vertical-align: top; border-bottom: .2mm solid var(--hair); }
+.confuse td b { display: block; color: var(--ink); }
+.confuse td span { color: var(--muted); }
+.confuse td.vs { color: var(--gold); font-weight: 700; padding: .7mm .4mm; }
+
+.pyq { margin: 0 0 1.4mm; font-size: 7.1pt; break-inside: avoid; }
+.pyq .src { color: var(--gold); font-weight: 700; font-size: 6.4pt; letter-spacing: .06em; text-transform: uppercase; }
+.pyq .q { margin: .2mm 0 .4mm; }
+.pyq ol { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 0 2mm; color: var(--muted); }
+.pyq li.ok { color: var(--maroon); font-weight: 700; }
+.pyq li b { font-weight: 700; margin-right: .8mm; }
+
+.practice { margin-top: auto; font-size: 6.8pt; color: var(--muted); border-top: .25mm solid var(--hair); padding-top: 1.2mm; }
+.practice b { color: var(--maroon); }
+
+.plate-foot { display: grid; grid-template-columns: 1fr auto; gap: 6mm; align-items: start; font-size: 5.9pt; line-height: 1.35; color: var(--muted); padding-top: 1.6mm; }
+.plate-foot .pg { font: 700 9pt/1 "Noto Sans"; color: var(--maroon); }
+
+/* ---------- cover ---------- */
+.cover { background: var(--maroon); color: var(--ivory); padding: 20mm 22mm; display: grid; grid-template-columns: 1.2fr 1fr; gap: 12mm; align-items: center; }
+.cover .kicker { color: var(--gold-light); font-size: 9pt; }
+.cover h1 { font: 700 40pt/1.02 "Noto Sans"; margin: 4mm 0 3mm; }
+.cover .sub { font-size: 12.5pt; max-width: 130mm; margin: 0 0 8mm; }
+.cover .meta { border-top: .4mm solid var(--gold-light); padding-top: 3mm; font-size: 9pt; color: #EBDCCB; }
+.cover .mark { width: 100%; }
+.cover .mark svg { width: 100%; height: auto; }
+.cover .logo { margin-top: 10mm; }
+.cover .logo svg { height: 10mm; width: auto; display: block; }
+.cover > div { min-width: 0; }
+
+/* ---------- contents ---------- */
+.contents { padding: 16mm 20mm; }
+.contents h2 { font: 700 20pt/1 "Noto Sans"; color: var(--maroon); margin: 0 0 2mm; }
+.contents .intro { max-width: 200mm; font-size: 10pt; color: var(--muted); margin: 0 0 8mm; }
+.contents table { border-collapse: collapse; width: 100%; font-size: 10pt; }
+.contents td { padding: 2.2mm 2mm; border-bottom: .25mm solid var(--hair); }
+.contents td.id { font-weight: 700; color: var(--maroon); width: 18mm; }
+.contents td.st { color: var(--maroon); letter-spacing: .08em; width: 22mm; }
+.contents td.pg { text-align: right; width: 15mm; color: var(--muted); }
+.contents .key { margin-top: 8mm; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6mm; font-size: 8.5pt; color: var(--muted); }
+.contents .key b { color: var(--maroon); display: block; font-size: 9pt; }
+.credits ul { margin: 3mm 0 0; padding-left: 5mm; font-size: 9pt; line-height: 1.5; }
+.credits li { margin-bottom: 2mm; }
+.credits { position: relative; }
+.credits .plate-foot { position: absolute; left: 14mm; right: 14mm; bottom: 8mm; }
