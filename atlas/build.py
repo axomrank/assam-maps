@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT))
 from lib.geo import esc  # noqa: E402
 
-PLATES = ["p0101_districts", "p0205_rivers", "p0302_protected", "p0303_national_parks", "p0304_sanctuaries", "p0305_elephant_reserves", "p0306_heritage", "p0801_highways", "p0802_railways"]
+PLATES = ["p0101_districts", "p0205_rivers", "p0302_protected", "p0303_national_parks", "p0304_sanctuaries", "p0305_elephant_reserves", "p0306_heritage", "p07a1_odop", "p0801_highways", "p0802_railways"]
 OUT = ROOT / "out"; OUT.mkdir(exist_ok=True)
 BRAND = ROOT / "data/raw/external"
 EDITION = "Phase 1 preview · " + datetime.date.today().strftime("%B %Y")
